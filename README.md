@@ -1,93 +1,114 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:211A27,50:79513F,100:C18B62&text=SHANJAYAN%20T.&fontSize=48&fontColor=F5F0E8&fontAlignY=42&animation=fadeIn&desc=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20GROW&descSize=15&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:211A27,50:79513F,100:C18B62&text=SHANJAYAN%20T.&fontSize=52&fontColor=F5F0E8&fontAlignY=40&animation=fadeIn&desc=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20GROW&descSize=16&descAlignY=65"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=C18B62&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Shanjayan.;CSE+%7C+AI+%26+ML+Student;Learning+Programming+Step+by+Step;Turning+Ideas+Into+Real+Projects."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=900&color=C18B62&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Shanjayan.;CSE+%7C+AI+%26+ML+Student.;Learning+Through+Real+Projects.;Growing+One+Line+of+Code+at+a+Time."/>
+
+<br/>
 
 <a href="https://www.linkedin.com/in/shanjayan-t-b4b53b398/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-211A27?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-79513F?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/shanjayan1">
-<img src="https://img.shields.io/badge/GitHub-Follow-211A27?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-211A27?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## ✦ ABOUT ME
+## ABOUT ME
 
-<img align="right" width="130" src="https://github.com/shanjayan1.png"/>
+I'm Shanjayan, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-I'm Shanjayan, a Computer Science Engineering student specializing in AI & ML.
-
-I believe in learning through practice, building projects and improving one step at a time.
+I enjoy learning programming, exploring technology and building projects that solve practical problems.
 
 - 🎓 B.E. CSE (AI & ML)
 - 💻 Interested in Software Development
 - 🤖 Exploring AI & Machine Learning
 - 🌱 Improving my programming fundamentals
-
-<br clear="right"/>
+- 🚀 Learning by building and experimenting
 
 ---
 
-## ✦ TECHNICAL SKILLS
+## TECHNICAL SKILLS
 
-**Programming Languages — Basic**
+<div align="center">
+
+**PROGRAMMING LANGUAGES · BASIC**
 
 <img src="https://skillicons.dev/icons?i=c,python,java&theme=light"/>
 
-**Web Technologies**
+**WEB TECHNOLOGIES**
 
 <img src="https://skillicons.dev/icons?i=html,css&theme=light"/>
 
-**Tools**
+**DEVELOPMENT TOOLS**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light"/>
 
----
-
-## ✦ EXPERIENCE & COMMUNITY
-
-| Organization | Role |
-|---|---|
-| Zaalima Development | Incoming Web Development Intern |
-| Swiggy | Campus Catalyst Ambassador |
-| AENEXZ | Campus Ambassador Intern |
-
-*Zaalima internship scheduled to start on 25 December 2026.*
+</div>
 
 ---
 
-## ✦ SELECTED PROJECTS
+## EXPERIENCE & COMMUNITY
 
-**01. WasteX**
+<table>
+<tr>
+<td width="33%" align="center">
+
+### AENEXZ
+
+**AI/ML Intern**
+
+</td>
+<td width="33%" align="center">
+
+### Krutanic
+
+**Generative AI Intern**
+
+</td>
+<td width="33%" align="center">
+
+### Swiggy
+
+**Campus Catalyst Ambassador**
+
+</td>
+</tr>
+</table>
+
+---
+
+## FEATURED PROJECTS
+
+### 01 · WasteX
 
 AI-based waste identification project.
 
-[Explore Project →](https://waste-x-pi.vercel.app/)
+[Explore WasteX →](https://waste-x-pi.vercel.app/)
 
-**02. Risk Analysis of Your Land**
+### 02 · Risk Analysis of Your Land
 
-Land risk analysis platform.
+A platform focused on land-related risk analysis.
 
 [Explore Project →](https://ps-10-ekdi.vercel.app/)
 
-**03. College Bus Tracker**
+### 03 · College Bus Tracker
 
-College bus tracking using phone GPS.
+A college bus tracking platform using phone GPS.
 
 [Explore Project →](https://vsbec-bus-tracker.vercel.app/login)
 
 ---
 
-## ✦ GITHUB ACTIVITY
+## GITHUB ACTIVITY
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shanjayan1&bg_color=211A27&color=F5F0E8&line=C18B62&point=F5F0E8&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shanjayan1&bg_color=211A27&color=F5F0E8&line=C18B62&point=F5F0E8&area=true&hide_border=true&radius=8"/>
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shanjayan1&show_icons=true&hide_border=true&bg_color=211A27&title_color=C18B62&text_color=F5F0E8&icon_color=C18B62"/>
 
@@ -99,12 +120,12 @@ College bus tracking using phone GPS.
 
 <div align="center">
 
-### "Great things are built one small step at a time."
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1200&color=C18B62&center=true&vCenter=true&width=600&lines=Dream+Big.+Start+Small.;Consistency+Creates+Progress.;Keep+Learning.+Keep+Building."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=17&duration=3500&pause=1300&color=C18B62&center=true&vCenter=true&width=500&lines=Stay+curious.;Keep+creating.;Never+stop+learning."/>
+### "Your journey is your greatest project."
+
+**THANK YOU FOR VISITING MY PROFILE!**
 
 <img src="https://komarev.com/ghpvc/?username=shanjayan1&style=flat-square&color=C18B62&label=PROFILE+VISITORS"/>
-
-</div>
 
 </div>
