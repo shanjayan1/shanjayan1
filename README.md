@@ -3,96 +3,79 @@
 
 # SHANJAYAN T.
 
-### AI/ML & Software Developer
+### Computer Science Engineering Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Learning+DSA+with+Java;Creating+Real+World+Projects" />
+<p>
+  <img src="https://img.shields.io/badge/CSE-AI%20%26%20ML-101C2C?style=for-the-badge&labelColor=101C2C"/>
+  <img src="https://img.shields.io/badge/BUILDING-NEW%20IDEAS-16B8A6?style=for-the-badge&labelColor=101C2C"/>
+</p>
 
-<br/>
-
-<a href="https://www.linkedin.com/in/shanjayan-t-b4b53b398/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/shanjayan1">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Hi! I'm Shanjayan, a Computer Science Engineering student specializing in AI & Machine Learning.
-
-- 🎓 Second-year CSE (AI & ML) student.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Exploring Software Development.
-- 🌱 Currently learning Java and Data Structures & Algorithms.
-- 🚀 Passionate about building practical solutions.
-
-> My previous GitHub account became inaccessible, so I'm continuing my development journey here.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,git,github,vscode&theme=dark" />
+<p>
+  <a href="https://github.com/shanjayan1">GitHub</a> •
+  <a href="https://www.linkedin.com/in/shanjayan-t-b4b53b398/">LinkedIn</a> •
+  <a href="https://shanjayan-portfolio.vercel.app/">Portfolio</a>
+</p>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## ABOUT
 
-### 01. WasteX
-AI-powered waste identification project.
+I'm Shanjayan, a Computer Science Engineering student interested in programming and software development.
 
-🔗 [Live Project](https://waste-x-pi.vercel.app/)
-
-### 02. Risk Analysis of Your Land
-A platform focused on land risk analysis.
-
-🔗 [Live Project](https://ps-10-ekdi.vercel.app/)
-
-### 03. College Bus Tracker
-College bus tracking platform using phone GPS.
-
-🔗 [Live Project](https://vsbec-bus-tracker.vercel.app/login)
+I enjoy learning through practical projects, exploring new technologies, and turning ideas into working solutions.
 
 ---
 
-## 📊 GitHub Statistics
+## TECHNICAL SKILLS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=shanjayan1&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=c,python,java,html,css,git,github,vscode&theme=dark" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanjayan1&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-<br/>
+<div align="center">
 
-<img width="65%" src="https://streak-stats.demolab.com?user=shanjayan1&theme=tokyonight&hide_border=true" />
+![C](https://img.shields.io/badge/C-101C2C?style=flat-square&logo=c&logoColor=16B8A6)
+![Python](https://img.shields.io/badge/Python-101C2C?style=flat-square&logo=python&logoColor=16B8A6)
+![Java](https://img.shields.io/badge/Java_Basics-101C2C?style=flat-square&logo=openjdk&logoColor=16B8A6)
+![HTML](https://img.shields.io/badge/HTML-101C2C?style=flat-square&logo=html5&logoColor=16B8A6)
+![CSS](https://img.shields.io/badge/CSS-101C2C?style=flat-square&logo=css3&logoColor=16B8A6)
+![Git](https://img.shields.io/badge/Git-101C2C?style=flat-square&logo=git&logoColor=16B8A6)
+![GitHub](https://img.shields.io/badge/GitHub-101C2C?style=flat-square&logo=github&logoColor=16B8A6)
 
 </div>
 
 ---
 
-## 🎯 Current Focus
+## SELECTED PROJECTS
 
-- Strengthening programming fundamentals.
-- Practicing Java and DSA.
-- Exploring AI/ML technologies.
-- Building useful software projects.
+**01 / WasteX**
+
+AI-based waste identification project.
+
+[View Live Project →](https://waste-x-pi.vercel.app/)
+
+**02 / Risk Analysis of Your Land**
+
+A platform for analysing land-related risks.
+
+[View Live Project →](https://ps-10-ekdi.vercel.app/)
+
+**03 / College Bus Tracker**
+
+College bus tracking using phone GPS.
+
+[View Live Project →](https://vsbec-bus-tracker.vercel.app/login)
 
 ---
 
 <div align="center">
 
-### 💡 Learn. Build. Improve. Repeat.
+### LEARN. BUILD. CREATE.
 
-*Turning curiosity into code.*
+<sub>Every project is a step forward.</sub>
 
 </div>
