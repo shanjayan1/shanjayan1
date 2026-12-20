@@ -3,79 +3,127 @@
 
 # SHANJAYAN T.
 
-### Computer Science Engineering Student
+### Computer Science Engineering Student | AI & ML
 
-<p>
-  <img src="https://img.shields.io/badge/CSE-AI%20%26%20ML-101C2C?style=for-the-badge&labelColor=101C2C"/>
-  <img src="https://img.shields.io/badge/BUILDING-NEW%20IDEAS-16B8A6?style=for-the-badge&labelColor=101C2C"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=D97736&center=true&vCenter=true&width=600&lines=Learning+Something+New+Every+Day.;Turning+Ideas+Into+Projects.;Growing+Through+Code+and+Experience.;Building+My+Own+Journey." />
 
-<p>
-  <a href="https://github.com/shanjayan1">GitHub</a> •
-  <a href="https://www.linkedin.com/in/shanjayan-t-b4b53b398/">LinkedIn</a> •
-  <a href="https://shanjayan-portfolio.vercel.app/">Portfolio</a>
-</p>
+<br/>
+
+<a href="https://www.linkedin.com/in/shanjayan-t-b4b53b398/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-171717?style=for-the-badge&logo=linkedin&logoColor=D97736"/>
+</a>
+<a href="https://github.com/shanjayan1">
+<img src="https://img.shields.io/badge/GitHub-Follow-171717?style=for-the-badge&logo=github&logoColor=F4F1EA"/>
+</a>
 
 </div>
 
 ---
 
-## ABOUT
+## ABOUT ME
 
-I'm Shanjayan, a Computer Science Engineering student interested in programming and software development.
+Hi, I'm Shanjayan, a CSE student specializing in Artificial Intelligence and Machine Learning.
 
-I enjoy learning through practical projects, exploring new technologies, and turning ideas into working solutions.
+I'm a beginner developer who believes in learning by building. I enjoy exploring programming, developing practical projects and gaining real-world experience.
+
+- 🎓 B.E. CSE (AI & ML)
+- 💻 Interested in Software Development
+- 🤖 Exploring AI & Machine Learning
+- 🌱 Currently improving my programming fundamentals
+- 🚀 Learning through internships, projects and experiences
 
 ---
 
 ## TECHNICAL SKILLS
 
-<div align="center">
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=c,python,java,html,css,git,github,vscode&theme=dark" />
+![C](https://img.shields.io/badge/C-Basic-D97736?style=flat-square)
+![Python](https://img.shields.io/badge/Python-Basic-D97736?style=flat-square)
+![Java](https://img.shields.io/badge/Java-Basic-D97736?style=flat-square)
 
-</div>
+**Web Technologies**
 
-<div align="center">
+![HTML](https://img.shields.io/badge/HTML-Basic-171717?style=flat-square&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-Basic-171717?style=flat-square&logo=css3)
 
-![C](https://img.shields.io/badge/C-101C2C?style=flat-square&logo=c&logoColor=16B8A6)
-![Python](https://img.shields.io/badge/Python-101C2C?style=flat-square&logo=python&logoColor=16B8A6)
-![Java](https://img.shields.io/badge/Java_Basics-101C2C?style=flat-square&logo=openjdk&logoColor=16B8A6)
-![HTML](https://img.shields.io/badge/HTML-101C2C?style=flat-square&logo=html5&logoColor=16B8A6)
-![CSS](https://img.shields.io/badge/CSS-101C2C?style=flat-square&logo=css3&logoColor=16B8A6)
-![Git](https://img.shields.io/badge/Git-101C2C?style=flat-square&logo=git&logoColor=16B8A6)
-![GitHub](https://img.shields.io/badge/GitHub-101C2C?style=flat-square&logo=github&logoColor=16B8A6)
+**Tools**
 
-</div>
+![Git](https://img.shields.io/badge/Git-Using-171717?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-Using-171717?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-Using-171717?style=flat-square&logo=visualstudiocode)
 
 ---
 
-## SELECTED PROJECTS
+## EXPERIENCE & ENGAGEMENT
 
-**01 / WasteX**
+### Zaalima Development
+**Web Development Intern**
+- Internship offer received.
+- Scheduled internship period: December 2026 – March 2027.
 
-AI-based waste identification project.
+### Swiggy
+**Campus Catalyst Ambassador**
+- Representing Swiggy on campus.
+- Engaging with the student community.
+
+### AENEXZ
+**Campus Ambassador Intern**
+- Campus ambassador experience.
+- November – December 2026.
+
+---
+
+## FEATURED PROJECTS
+
+### 01. WasteX
+An AI-based waste identification project.
 
 [View Live Project →](https://waste-x-pi.vercel.app/)
 
-**02 / Risk Analysis of Your Land**
-
-A platform for analysing land-related risks.
+### 02. Risk Analysis of Your Land
+A platform focused on analysing land-related risks.
 
 [View Live Project →](https://ps-10-ekdi.vercel.app/)
 
-**03 / College Bus Tracker**
-
-College bus tracking using phone GPS.
+### 03. College Bus Tracker
+A college bus tracking platform using phone GPS.
 
 [View Live Project →](https://vsbec-bus-tracker.vercel.app/login)
 
 ---
 
+## CURRENT LEARNING JOURNEY
+
+- Strengthening C, Python and Java fundamentals.
+- Practising programming and problem-solving.
+- Exploring AI and Machine Learning.
+- Improving software development skills.
+
+---
+
+## A THOUGHT I BELIEVE IN
+
 <div align="center">
 
-### LEARN. BUILD. CREATE.
+### "Start where you are.
+### Use what you have.
+### Build what you can."
 
-<sub>Every project is a step forward.</sub>
+**Progress over perfection. Always.**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=shanjayan1&style=flat-square&color=D97736&label=PROFILE+VIEWS" />
+
+<br/>
+
+**THANK YOU FOR VISITING MY PROFILE!**
+
+*Still learning. Still building. Just getting started.*
 
 </div>
